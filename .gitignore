@@ -1,0 +1,12 @@
+# FunASR 模型缓存（体积数 GB，不入库）
+models/
+
+# ModelScope 运行锁文件
+.lock/
+
+# Python 运行产物
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
